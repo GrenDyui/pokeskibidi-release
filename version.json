@@ -1,9 +1,9 @@
 {
-  "version": "1.8.0",
-  "releaseDate": "2026-11-28T05:19:16.925Z",
-  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.0/app.asar",
-  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.0/app.asar",
-  "asarSize": 2168883,
-  "sha256": "9ad348a5b724079393ad533f4cf6817cbcf7c2c570978c1b77087c314639bea9",
-  "notes": "Bản cập nhật v1.8.0 — Tự động nhận Nhiệm vụ/Quà, Sao lưu Profile, Ưu tiên Đền Buff & Cẩm nang BiS:\n• Tự động nhận Nhiệm vụ Ngày/Tuần & Quà Server định kỳ (kèm nút \"Nhận thưởng ngay\" cho cả Sinh tồn & Câu cá) và theo dõi tiến độ Pass trong Phiên & Nhật ký.\n• Sao lưu & Chuyển máy nhanh: Xuất / Nhập cấu hình JSON (tự động lọc bỏ thông tin nhạy cảm & giữ nguyên mật khẩu/token máy hiện tại).\n• Thêm tùy chọn ưu tiên ăn Đền Buff & săn Meowth Vàng (#huntAltar) cùng Cẩm nang Best Build Crafting (BiS) tối ưu x2–x3 sản lượng.\n• Sửa hiển thị đủ 10 vùng bản đồ (Kanto → Hall of Origin) và bổ sung chỉ số tốc độ ván/giờ trực tiếp."
+  "version": "1.8.1",
+  "releaseDate": "2026-11-28T13:16:27.605Z",
+  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.1/app.asar",
+  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.1/app.asar",
+  "asarSize": 2186606,
+  "sha256": "8b26302deb76bd0e6b17dc195134689e1d64d5a37a1226f8ec6e4df7f6ac84a6",
+  "notes": "Bản cập nhật v1.8.1 — Shop Kecleon thông minh, vá đứng bảng #scr-shop & đồng bộ PokéLit f9edb74754:\n• [P0] Sửa dứt điểm lỗi đứng bảng Kecleon's shop (#scr-shop): bỏ xung đột gate kép giữa page.js và pilot.js và dùng chuẩn G.RunUI.closeShop() kèm cầu chì tự thoát sau 6.5–8 giây.\n• Thêm Tự động mua Held Item tại Shop Kecleon (ưu tiên Quick Claw cho DPS, Amulet Coin khi farm vàng, Assault Vest khi leo Arceus/Titan) kèm bật tự động \"Keep it for the whole run\" và tự ghé sạp trong bán kính 1100px.\n• Đồng bộ bản build PokéLit web mới nhất f9edb74754."
 }
