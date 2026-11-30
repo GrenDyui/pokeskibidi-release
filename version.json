@@ -1,9 +1,9 @@
 {
-  "version": "1.8.1",
-  "releaseDate": "2026-11-28T13:16:27.605Z",
-  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.1/app.asar",
-  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.1/app.asar",
-  "asarSize": 2186606,
-  "sha256": "8b26302deb76bd0e6b17dc195134689e1d64d5a37a1226f8ec6e4df7f6ac84a6",
-  "notes": "Bản cập nhật v1.8.1 — Shop Kecleon thông minh, vá đứng bảng #scr-shop & đồng bộ PokéLit f9edb74754:\n• [P0] Sửa dứt điểm lỗi đứng bảng Kecleon's shop (#scr-shop): bỏ xung đột gate kép giữa page.js và pilot.js và dùng chuẩn G.RunUI.closeShop() kèm cầu chì tự thoát sau 6.5–8 giây.\n• Thêm Tự động mua Held Item tại Shop Kecleon (ưu tiên Quick Claw cho DPS, Amulet Coin khi farm vàng, Assault Vest khi leo Arceus/Titan) kèm bật tự động \"Keep it for the whole run\" và tự ghé sạp trong bán kính 1100px.\n• Đồng bộ bản build PokéLit web mới nhất f9edb74754."
+  "version": "1.8.2",
+  "releaseDate": "2026-11-30T05:29:41.449Z",
+  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.2/app.asar",
+  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.2/app.asar",
+  "asarSize": 2188961,
+  "sha256": "38e4ff1eda1175de8d3f80c0a638043fcdbc0d6a340350deedf7afbe6c0c62c6",
+  "notes": "Bản cập nhật v1.8.2 — Tự động tắt bảng THE COLOSSUS FELL / Club War & đồng bộ PokéLit 460800439d:\n• Tự động bấm Continue đóng các bảng thông báo toàn màn hình của Club (THE COLOSSUS FELL, tổng kết Club War .cws .cws-ok) và thông báo chính thức (.evx-ann) ngay cả khi đang treo Sinh tồn hoặc Câu cá (chạy nền/Eco mode), không còn đứng hình chờ bấm tay.\n• Đồng bộ bản build PokéLit web mới nhất 460800439d."
 }
