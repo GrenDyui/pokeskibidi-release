@@ -1,9 +1,9 @@
 {
-  "version": "1.8.3",
-  "releaseDate": "2026-11-30T12:29:38.943Z",
-  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.3/app.asar",
-  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.3/app.asar",
-  "asarSize": 2199899,
-  "sha256": "b233f1ee07c68fa18cbe551872437f2eca70f78a2c80132ccf1c4b3a452058fd",
-  "notes": "Bản cập nhật v1.8.3 — Nâng cấp Né Chiêu V2 (24 hướng · CPA né đạn · Gradient vùng nổ/KO) & đồng bộ PokéLit 1900d7d0c2:\n• Nâng cấp hệ thống né chiêu từ 16 hướng lên 24 hướng (mỗi 15°) kết hợp tính toán đường bay CPA để lách ngang đạn Boss (nova/volley) và né sớm pha vận chiêu boss.ai.cast / lao của charger.\n• Thêm gradient khoảng cách + độ khẩn cấp thời gian + kiểm tra điểm giữa hành lang đi qua giúp thoát mượt vòng nổ chồng chéo (rain/beam), ưu tiên tuyệt đối né vùng tử thần (fx: 'ko') & chuẩn bị sẵn cho Hall of Origin / Tower mới.\n• Đồng bộ bản build PokéLit web mới nhất 1900d7d0c2."
+  "version": "1.8.4",
+  "releaseDate": "2026-11-30T17:11:28.903Z",
+  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.4/app.asar",
+  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.4/app.asar",
+  "asarSize": 2207793,
+  "sha256": "ba5c73e6338d440905fcc414d875e831a8816c400977b11e6a989da7f8349fcc",
+  "notes": "Bản cập nhật v1.8.4 — Thêm tùy chọn Bật/Tắt Né ở Map thường (Tập trung mở rương · Vào Arceus luôn bật né):\n• Thêm công tắc \"Né quái & đạn ở Map thường\" (normalMapDodge) trong Cài đặt & nút bật/tắt nhanh 🛡️ Né ngay trên thanh Toolbar (bật/tắt nóng không cần dừng phiên).\n• Khi tắt ở map thường: bot bỏ qua né quái, boss thường, đạn & vùng nổ thường để đi thẳng và đứng yên mở rương không bị khựng/né vòng; chỉ giữ né vùng kết liễu (fx: 'ko') nếu có.\n• Khi vào Arceus (Judgment), Rift Arena hoặc Titan Arena: bot LUÔN tự động kích hoạt đầy đủ hệ thống Né Chiêu V2 (24 hướng, CPA, boss cast/charger)."
 }
