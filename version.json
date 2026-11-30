@@ -1,9 +1,9 @@
 {
-  "version": "1.8.2",
-  "releaseDate": "2026-11-30T05:29:41.449Z",
-  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.2/app.asar",
-  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.2/app.asar",
-  "asarSize": 2188961,
-  "sha256": "38e4ff1eda1175de8d3f80c0a638043fcdbc0d6a340350deedf7afbe6c0c62c6",
-  "notes": "Bản cập nhật v1.8.2 — Tự động tắt bảng THE COLOSSUS FELL / Club War & đồng bộ PokéLit 460800439d:\n• Tự động bấm Continue đóng các bảng thông báo toàn màn hình của Club (THE COLOSSUS FELL, tổng kết Club War .cws .cws-ok) và thông báo chính thức (.evx-ann) ngay cả khi đang treo Sinh tồn hoặc Câu cá (chạy nền/Eco mode), không còn đứng hình chờ bấm tay.\n• Đồng bộ bản build PokéLit web mới nhất 460800439d."
+  "version": "1.8.3",
+  "releaseDate": "2026-11-30T12:29:38.943Z",
+  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.3/app.asar",
+  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.3/app.asar",
+  "asarSize": 2199899,
+  "sha256": "b233f1ee07c68fa18cbe551872437f2eca70f78a2c80132ccf1c4b3a452058fd",
+  "notes": "Bản cập nhật v1.8.3 — Nâng cấp Né Chiêu V2 (24 hướng · CPA né đạn · Gradient vùng nổ/KO) & đồng bộ PokéLit 1900d7d0c2:\n• Nâng cấp hệ thống né chiêu từ 16 hướng lên 24 hướng (mỗi 15°) kết hợp tính toán đường bay CPA để lách ngang đạn Boss (nova/volley) và né sớm pha vận chiêu boss.ai.cast / lao của charger.\n• Thêm gradient khoảng cách + độ khẩn cấp thời gian + kiểm tra điểm giữa hành lang đi qua giúp thoát mượt vòng nổ chồng chéo (rain/beam), ưu tiên tuyệt đối né vùng tử thần (fx: 'ko') & chuẩn bị sẵn cho Hall of Origin / Tower mới.\n• Đồng bộ bản build PokéLit web mới nhất 1900d7d0c2."
 }
