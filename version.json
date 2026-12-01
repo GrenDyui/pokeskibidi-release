@@ -1,9 +1,9 @@
 {
-  "version": "1.8.5",
-  "releaseDate": "2026-12-01T16:51:51.233Z",
-  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.5/app.asar",
-  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.5/app.asar",
-  "asarSize": 2215551,
-  "sha256": "b6493e1a53c1e5f5c45370f965b726330775e136b6f04e811c3126ba09c61490",
-  "notes": "Bản cập nhật v1.8.5 — Ưu tiên Sự Kiện Giải Cứu, Sửa Lỗi Tự Cập Nhật (.ps1 UTF-8 BOM/SHA-256) & Đồng Bộ PokéLit 8fc0e219a1:\n• Nâng tier mục tiêu Sự kiện Giải cứu (\"đi cứu\" 4.4 / \"hộ tống\" 4.6) vượt trên rương/đền buff/Shop Kecleon và thêm vào vHiPrio (mở rộng A* 220px + tìm đường tầm xa) để bot không bỏ lỡ vé từ nhiệm vụ giải cứu (trừ Rift/Titan/Judgment).\n• Khắc phục triệt để lỗi \"Áp dụng bản mới\" không thay được app.asar ở một số máy: dùng script .ps1 UTF-8 BOM (-File), thoát ký tự đặc biệt/tiếng Việt/$, taskkill /F /T cây tiến trình, kiểm tra SHA-256 + dung lượng, dự phòng Copy/Rollback an toàn và fallback cmd.exe.\n• Gỡ baselineBuild cũ bị kẹt ở main.cjs và đồng bộ build PokéLit mới nhất 8fc0e219a1."
+  "version": "1.8.6",
+  "releaseDate": "2026-12-01T22:45:42.701Z",
+  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.6/app.asar",
+  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.6/app.asar",
+  "asarSize": 2225548,
+  "sha256": "045d9030fef26da0282ad42d777edc70b3312c38e8ab3132dab2ebbaee8db1a7",
+  "notes": "Bản cập nhật v1.8.6 — Thêm tính năng Né Cổng Titan Rift & Rift thường chủ động 4 lớp:\n• Khi tắt \"Tự vào cổng Titan\" (hoặc tắt \"Vào Rift\"): bot chủ động né vòng 4 lớp (A* khóa ô quanh cổng, Raycast fn76, Trường lực đẩy fnPortalPen kể cả khi tắt né map thường, và Thoát khẩn cấp nếu cổng spawn ngay dưới chân).\n• Tạm bỏ qua rương/đền/vật phẩm nằm lọt bên trong vùng kích hoạt của cổng bị tắt (64px quanh portal.y - 20 với Titan, 30px quanh rift.y - 10 với Rift) để không vô tình bị hút vào đấu trường làm mất thời gian.\n• Đồng bộ hai chiều tùy chọn titan trong savePilotOption & setHuntSettings."
 }
