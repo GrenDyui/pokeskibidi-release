@@ -1,9 +1,9 @@
 {
-  "version": "1.8.6",
-  "releaseDate": "2026-12-01T22:45:42.701Z",
-  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.6/app.asar",
-  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.6/app.asar",
-  "asarSize": 2225548,
-  "sha256": "045d9030fef26da0282ad42d777edc70b3312c38e8ab3132dab2ebbaee8db1a7",
-  "notes": "Bản cập nhật v1.8.6 — Thêm tính năng Né Cổng Titan Rift & Rift thường chủ động 4 lớp:\n• Khi tắt \"Tự vào cổng Titan\" (hoặc tắt \"Vào Rift\"): bot chủ động né vòng 4 lớp (A* khóa ô quanh cổng, Raycast fn76, Trường lực đẩy fnPortalPen kể cả khi tắt né map thường, và Thoát khẩn cấp nếu cổng spawn ngay dưới chân).\n• Tạm bỏ qua rương/đền/vật phẩm nằm lọt bên trong vùng kích hoạt của cổng bị tắt (64px quanh portal.y - 20 với Titan, 30px quanh rift.y - 10 với Rift) để không vô tình bị hút vào đấu trường làm mất thời gian.\n• Đồng bộ hai chiều tùy chọn titan trong savePilotOption & setHuntSettings."
+  "version": "1.8.7",
+  "releaseDate": "2026-12-02T17:03:06.078Z",
+  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.7/app.asar",
+  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.7/app.asar",
+  "asarSize": 2230772,
+  "sha256": "9c3c807ca579fe29a30b6334c7985a4a2efd3c25057e47269365aa0d5685a004",
+  "notes": "Bản cập nhật v1.8.7 — Sửa triệt để lỗi đồng bộ nút Keep tại Shop Kecleon (shopKeep) qua nhiều ván:\n• Đồng bộ hai chiều idempotent giữa cài đặt bot (kecleonKeepAllRun) và trạng thái shopKeep của PokéLit: tự động BẬT khi cần giữ cả ván, và tự động TẮT nếu trước đó game đang lưu sẵn true.\n• Không bao giờ click đảo ngược mù nút #shop-keep khi trạng thái hiện tại đã khớp — tránh tuyệt đối lỗi bị bật lại Keep nhầm ở các ván kế tiếp.\n• Đồng bộ hai chiều autoKecleon, kecleonPreset và kecleonKeepAllRun trong savePilotOption & setHuntSettings."
 }
