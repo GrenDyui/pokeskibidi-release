@@ -1,9 +1,9 @@
 {
-  "version": "1.8.7",
-  "releaseDate": "2026-12-02T17:03:06.078Z",
-  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.7/app.asar",
-  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.7/app.asar",
-  "asarSize": 2230772,
-  "sha256": "9c3c807ca579fe29a30b6334c7985a4a2efd3c25057e47269365aa0d5685a004",
-  "notes": "Bản cập nhật v1.8.7 — Sửa triệt để lỗi đồng bộ nút Keep tại Shop Kecleon (shopKeep) qua nhiều ván:\n• Đồng bộ hai chiều idempotent giữa cài đặt bot (kecleonKeepAllRun) và trạng thái shopKeep của PokéLit: tự động BẬT khi cần giữ cả ván, và tự động TẮT nếu trước đó game đang lưu sẵn true.\n• Không bao giờ click đảo ngược mù nút #shop-keep khi trạng thái hiện tại đã khớp — tránh tuyệt đối lỗi bị bật lại Keep nhầm ở các ván kế tiếp.\n• Đồng bộ hai chiều autoKecleon, kecleonPreset và kecleonKeepAllRun trong savePilotOption & setHuntSettings."
+  "version": "1.8.8",
+  "releaseDate": "2026-12-03T14:42:44.093Z",
+  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.8/app.asar",
+  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.8/app.asar",
+  "asarSize": 2231451,
+  "sha256": "de52d7aa8ec4c479315f40be43407a552597b506718c4fb32b03d6ac21c6ef7d",
+  "notes": "Bản cập nhật v1.8.8 — Sửa triệt để lỗi tự khóa Held Item cả ván (shopKeep / itemLock) & Đồng bộ build PokéLit f978125e3f:\n• Sửa lỗi đồng bộ khởi động ở page.js attach() & settingsRevision khiến kecleonKeepAllRun = false không được truyền xuống pilot khi mới mở app.\n• Bọc trực tiếp RunUI.showShop & Shop.buy để ép đồng bộ G.Settings.shopKeep trước khi vẽ UI và chặn itemLock = true ngay sau khi mua đồ nếu đã tắt \"Khóa Held Item cả ván\".\n• Loại bỏ thẻ .lock (#3) khỏi tự chọn nhặt đồ rơi #scr-item để không bao giờ tự khóa nhầm item ngoài đường.\n• Đồng bộ bản build PokéLit f978125e3f (Hall of Origin Beta)."
 }
