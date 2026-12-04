@@ -1,9 +1,9 @@
 {
-  "version": "1.8.8",
-  "releaseDate": "2026-12-03T14:42:44.093Z",
-  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.8/app.asar",
-  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.8/app.asar",
-  "asarSize": 2231451,
-  "sha256": "de52d7aa8ec4c479315f40be43407a552597b506718c4fb32b03d6ac21c6ef7d",
-  "notes": "Bản cập nhật v1.8.8 — Sửa triệt để lỗi tự khóa Held Item cả ván (shopKeep / itemLock) & Đồng bộ build PokéLit f978125e3f:\n• Sửa lỗi đồng bộ khởi động ở page.js attach() & settingsRevision khiến kecleonKeepAllRun = false không được truyền xuống pilot khi mới mở app.\n• Bọc trực tiếp RunUI.showShop & Shop.buy để ép đồng bộ G.Settings.shopKeep trước khi vẽ UI và chặn itemLock = true ngay sau khi mua đồ nếu đã tắt \"Khóa Held Item cả ván\".\n• Loại bỏ thẻ .lock (#3) khỏi tự chọn nhặt đồ rơi #scr-item để không bao giờ tự khóa nhầm item ngoài đường.\n• Đồng bộ bản build PokéLit f978125e3f (Hall of Origin Beta)."
+  "version": "1.8.9",
+  "releaseDate": "2026-12-04T16:19:20.313Z",
+  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.9/app.asar",
+  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.9/app.asar",
+  "asarSize": 2247379,
+  "sha256": "81a7eb9048df3944b15b333db2b23477a7f99bb70fa0bbb9689e870ab23b66de",
+  "notes": "Bản cập nhật v1.8.9 — Webhook cộng dồn toàn phiên treo xuyên mọi lần reset chu kỳ:\n• Giữ nguyên & cộng dồn tổng Xu, Rương, Vé thường/×10, Đá IV, Shiny, Quái, Boss, Thời gian treo và số lần reset xuyên qua tự reset chu kỳ (restartCycle) lẫn tự phục hồi lỗi (recovery).\n• Phân biệt rõ trên Discord giữa \"Chuyển chu kỳ #N (Tự khởi động lại)\" và \"Tổng kết toàn bộ quá trình treo\" khi bấm Dừng hoặc chạy xong mục tiêu.\n• Hiển thị mục \"🌐 Tổng toàn phiên treo\" (kèm tốc độ xu/giờ & rương/giờ thực tế cả phiên) trên báo cáo 5 phút, kết thúc ván, tiếp nối sau reset và tổng kết cuối phiên.\n• Thêm bảng xem tổng cộng toàn phiên treo & nút \"Đặt lại tổng phiên\" trong Cài đặt → Trạng thái & Lịch sử gửi."
 }
