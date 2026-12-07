@@ -1,9 +1,9 @@
 {
-  "version": "1.8.11",
-  "releaseDate": "2026-12-07T15:54:46.603Z",
-  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.11/app.asar",
-  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.11/app.asar",
-  "asarSize": 2247700,
-  "sha256": "88218c1d220ab3ae67598748932bc6367b365ec3251d7f4c8f0b43225fe9a2b6",
-  "notes": "Bản cập nhật v1.8.11 — Bổ sung đủ 9 Map (Alola, Galar, Paldea) trong mục Chọn bản đồ mục tiêu:\n• Bổ sung thêm Map 7 (Alola), Map 8 (Galar) và Map 9 (Paldea) vào danh sách \"Bản đồ mục tiêu\" trong Cài đặt.\n• Giữ trọn đồng bộ PokéLit Build 555b1896ad, sửa ưu tiên nhặt Đá IV (ivgem) và Webhook cộng dồn xuyên reset chu kỳ."
+  "version": "1.8.12",
+  "releaseDate": "2026-12-07T16:18:02.880Z",
+  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.12/app.asar",
+  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.12/app.asar",
+  "asarSize": 2261326,
+  "sha256": "679b735b75911b957426c93f91099187e8150cd40fae44b3522dbdfdc14746e9",
+  "notes": "Bản cập nhật v1.8.12 — Tự dùng Auto-Level Sort trên mọi Map chưa clear (An toàn 100%):\n• Khi chơi ở map mới chưa từng clear (Alola, Galar, Paldea...), bộ chọn thẻ của PokeSkibidi tự đọc (read-only) bảng Auto-Level Sort bạn đã xếp sẵn trong game để click đúng thẻ ưu tiên (Evo → Chiêu/Chỉ số đúng thứ tự → tự bấm Reroll khi thẻ ra dưới mốc Reroll).\n• Tự động tắt AUTO VIGOR khi mới vào map chưa clear (nếu game tự bật từ cài đặt Auto-Level), tránh bị cộng nhầm toàn +15 HP thay vì nâng chiêu.\n• Thêm nút bật/tắt \"Tự dùng Auto-Level Sort ở map chưa clear\" trong Cài đặt (mặc định Bật), hoàn toàn không sửa biến game hay bypass anti-cheat."
 }
