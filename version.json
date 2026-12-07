@@ -1,9 +1,9 @@
 {
-  "version": "1.8.10",
-  "releaseDate": "2026-12-07T14:44:01.363Z",
-  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.10/app.asar",
-  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.10/app.asar",
-  "asarSize": 2247543,
-  "sha256": "737d65e75c916b239e5395c9f2d0056717ec1dbd3bf7d6767486ccb45e7c84ac",
-  "notes": "Bản cập nhật v1.8.10 — Đồng bộ PokéLit Live Build 555b1896ad (58671b2bbd) & Sửa lỗi bỏ sót Đá IV rơi trên đất (ivgem):\n• Đồng bộ hoàn chỉnh với bản cập nhật mới nhất của PokéLit (Build 555b1896ad / 58671b2bbd — Bazaar, HallRegalia, Beacons & LuckyHour), kiểm định tương thích toàn bộ Guard, Shop Kecleon, AutoBond và /fish.\n• Sửa lỗi bot đánh giá sai ưu tiên nhặt Đá IV rơi trên đất (kind: 'ivgem') trong pilot.js & site.js: tự động gom Đá IV kể cả khi đang bật Tập trung săn Rương (chestFocus).\n• Giữ nguyên toàn bộ nâng cấp Webhook cộng dồn xuyên mọi lần reset chu kỳ từ v1.8.9."
+  "version": "1.8.11",
+  "releaseDate": "2026-12-07T15:54:46.603Z",
+  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.11/app.asar",
+  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.11/app.asar",
+  "asarSize": 2247700,
+  "sha256": "88218c1d220ab3ae67598748932bc6367b365ec3251d7f4c8f0b43225fe9a2b6",
+  "notes": "Bản cập nhật v1.8.11 — Bổ sung đủ 9 Map (Alola, Galar, Paldea) trong mục Chọn bản đồ mục tiêu:\n• Bổ sung thêm Map 7 (Alola), Map 8 (Galar) và Map 9 (Paldea) vào danh sách \"Bản đồ mục tiêu\" trong Cài đặt.\n• Giữ trọn đồng bộ PokéLit Build 555b1896ad, sửa ưu tiên nhặt Đá IV (ivgem) và Webhook cộng dồn xuyên reset chu kỳ."
 }
