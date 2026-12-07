@@ -1,9 +1,9 @@
 {
-  "version": "1.8.9",
-  "releaseDate": "2026-12-04T16:19:20.313Z",
-  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.9/app.asar",
-  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.9/app.asar",
-  "asarSize": 2247379,
-  "sha256": "81a7eb9048df3944b15b333db2b23477a7f99bb70fa0bbb9689e870ab23b66de",
-  "notes": "Bản cập nhật v1.8.9 — Webhook cộng dồn toàn phiên treo xuyên mọi lần reset chu kỳ:\n• Giữ nguyên & cộng dồn tổng Xu, Rương, Vé thường/×10, Đá IV, Shiny, Quái, Boss, Thời gian treo và số lần reset xuyên qua tự reset chu kỳ (restartCycle) lẫn tự phục hồi lỗi (recovery).\n• Phân biệt rõ trên Discord giữa \"Chuyển chu kỳ #N (Tự khởi động lại)\" và \"Tổng kết toàn bộ quá trình treo\" khi bấm Dừng hoặc chạy xong mục tiêu.\n• Hiển thị mục \"🌐 Tổng toàn phiên treo\" (kèm tốc độ xu/giờ & rương/giờ thực tế cả phiên) trên báo cáo 5 phút, kết thúc ván, tiếp nối sau reset và tổng kết cuối phiên.\n• Thêm bảng xem tổng cộng toàn phiên treo & nút \"Đặt lại tổng phiên\" trong Cài đặt → Trạng thái & Lịch sử gửi."
+  "version": "1.8.10",
+  "releaseDate": "2026-12-07T14:44:01.363Z",
+  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.10/app.asar",
+  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.10/app.asar",
+  "asarSize": 2247543,
+  "sha256": "737d65e75c916b239e5395c9f2d0056717ec1dbd3bf7d6767486ccb45e7c84ac",
+  "notes": "Bản cập nhật v1.8.10 — Đồng bộ PokéLit Live Build 555b1896ad (58671b2bbd) & Sửa lỗi bỏ sót Đá IV rơi trên đất (ivgem):\n• Đồng bộ hoàn chỉnh với bản cập nhật mới nhất của PokéLit (Build 555b1896ad / 58671b2bbd — Bazaar, HallRegalia, Beacons & LuckyHour), kiểm định tương thích toàn bộ Guard, Shop Kecleon, AutoBond và /fish.\n• Sửa lỗi bot đánh giá sai ưu tiên nhặt Đá IV rơi trên đất (kind: 'ivgem') trong pilot.js & site.js: tự động gom Đá IV kể cả khi đang bật Tập trung săn Rương (chestFocus).\n• Giữ nguyên toàn bộ nâng cấp Webhook cộng dồn xuyên mọi lần reset chu kỳ từ v1.8.9."
 }
