@@ -1,9 +1,9 @@
 {
-  "version": "1.8.12",
-  "releaseDate": "2026-12-07T16:18:02.880Z",
-  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.12/app.asar",
-  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.12/app.asar",
-  "asarSize": 2261326,
-  "sha256": "679b735b75911b957426c93f91099187e8150cd40fae44b3522dbdfdc14746e9",
-  "notes": "Bản cập nhật v1.8.12 — Tự dùng Auto-Level Sort trên mọi Map chưa clear (An toàn 100%):\n• Khi chơi ở map mới chưa từng clear (Alola, Galar, Paldea...), bộ chọn thẻ của PokeSkibidi tự đọc (read-only) bảng Auto-Level Sort bạn đã xếp sẵn trong game để click đúng thẻ ưu tiên (Evo → Chiêu/Chỉ số đúng thứ tự → tự bấm Reroll khi thẻ ra dưới mốc Reroll).\n• Tự động tắt AUTO VIGOR khi mới vào map chưa clear (nếu game tự bật từ cài đặt Auto-Level), tránh bị cộng nhầm toàn +15 HP thay vì nâng chiêu.\n• Thêm nút bật/tắt \"Tự dùng Auto-Level Sort ở map chưa clear\" trong Cài đặt (mặc định Bật), hoàn toàn không sửa biến game hay bypass anti-cheat."
+  "version": "1.8.13",
+  "releaseDate": "2026-12-08T16:31:38.901Z",
+  "asarUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.13/app.asar",
+  "asarFallbackUrl": "https://github.com/GrenDyui/pokeskibidi-release/releases/download/v1.8.13/app.asar",
+  "asarSize": 2265240,
+  "sha256": "07c96c616c132f6577314f1f4d54e6f9b8ef54d8bdcc1b69f7b982229a12feaf",
+  "notes": "Bản cập nhật v1.8.13 — Đồng bộ PokéLit ac3dea8e29 & Tối ưu Năng suất Hợp lệ:\n• Đồng bộ baseline monitor sang PokéLit build ac3dea8e29 (6f8467a3b8) và kiểm chứng tương thích 18 module mới (bao gồm IV stats mới).\n• Tự động bật ×2 SPEED & AUTO RIFT chính chủ khi server mở Boost Beacon (Boost Hour) hoặc khi có Boost Pass thật (chỉ kích hoạt khi game xác nhận x2Ok/autoOk = true).\n• Tối ưu \"Ưu tiên tìm rương\": mở rộng tầm rẽ nhặt cho vật phẩm siêu hiếm (520px cho Vé ×10 / IV Gem / Gem, 380px cho Vé ×1 / Held Item) để không bỏ sót rớt từ Gholdengo/Rương lớn.\n• Giảm thời gian chờ chết khi lên cấp & chọn thẻ (700ms → 300ms settle, 800ms → 400ms cooldown) mà vẫn giữ nguyên độ trễ tự nhiên an toàn."
 }
